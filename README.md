@@ -75,5 +75,5 @@ Notlar şu dosyada saklanır:
 
 ## Öğrenci Bilgileri
 
-- **Ad Soyad:** AD SOYAD
-- **Öğrenci No:** 0000000000
+- **Ad Soyad:** Mehmet Boztepe
+- **Öğrenci No:** 240541084
